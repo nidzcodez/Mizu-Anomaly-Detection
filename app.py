@@ -34,6 +34,7 @@ import plotly.express as px
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 import streamlit as st
+import gh_link
 import auth
 
 # MIZU core modules
@@ -1868,6 +1869,7 @@ def main():
                 st.page_link(ref, label=label)
 
     st.markdown('<div class="page-enter">', unsafe_allow_html=True)
+    gh_link.render()
     pg.run()
     st.markdown('</div>', unsafe_allow_html=True)
 
